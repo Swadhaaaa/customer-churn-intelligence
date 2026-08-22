@@ -1,0 +1,7 @@
+ChurnRisk,CustomerValue,Customers,AvgMonthlyCharges,MonthlyChargesExposure,AvgChurnProbability,Segment,RecommendedAction
+High Risk,Low,580,36.957931034482755,21435.6,0.6271409842906559,High Risk / Low,Low-cost automated retention intervention
+High Risk,Medium,1052,68.66620722433461,72236.85,0.7131541396884619,High Risk / Medium,Targeted retention campaign
+High Risk,High,1556,93.79627249357327,145947.0,0.7364553355893922,High Risk / High,Priority retention outreach + personalized offer
+Low Risk,Low,1719,24.28999418266434,41754.5,0.14877934568691564,Low Risk / Low,Standard customer support
+Low Risk,Medium,1026,64.60896686159845,66288.8,0.16894622897726178,Low Risk / Medium,Monitor and maintain engagement
+Low Risk,High,1110,97.70617117117118,108453.85,0.2047227382211438,Low Risk / High,Loyalty and upsell strategy

@@ -1,0 +1,7 @@
+Segment,Customers,ChurnedCustomers,ActualChurnRate,AvgChurnProbability,MonthlyChargesExposure
+High Risk / High,1556,802,51.54,0.736,145947.0
+High Risk / Low,580,252,43.45,0.627,21435.6
+High Risk / Medium,1052,518,49.24,0.713,72236.85
+Low Risk / High,1110,104,9.37,0.205,108453.85
+Low Risk / Low,1719,109,6.34,0.149,41754.5
+Low Risk / Medium,1026,84,8.19,0.169,66288.8
